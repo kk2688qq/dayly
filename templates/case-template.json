@@ -1,0 +1,32 @@
+{
+  "id": "P000",
+  "slug": "project-name",
+  "publishedAt": "YYYY-MM-DD",
+  "status": "draft",
+  "name": "项目名称",
+  "tagline": "项目如何创造价值的一句话",
+  "hook": "最值得读者记住的判断",
+  "summary": "80—120 字摘要：产品、用户、切口与商业结果。",
+  "category": "从 docs/TAXONOMY.md 选择一个行业",
+  "businessModel": "从 docs/TAXONOMY.md 选择一个创业模型",
+  "customer": "主要付费用户",
+  "pricing": "订阅制 / 按次付费 / 抽成 / 服务费 / 广告",
+  "launchCost": "低 / 中 / 高",
+  "chinaOpportunity": 3,
+  "keywords": ["关键词一", "关键词二", "关键词三"],
+  "metrics": [
+    {"label": "最小切口", "value": "具体功能"},
+    {"label": "核心增长", "value": "主要渠道"},
+    {"label": "复制难度", "value": "较低 / 中等 / 较高"}
+  ],
+  "sections": [
+    {"title": "一、用户真正购买的结果", "paragraphs": ["正文。"], "quote": "可选的核心判断。"},
+    {"title": "二、最小可行切入口", "paragraphs": ["正文。"]},
+    {"title": "三、增长与商业模式", "paragraphs": ["正文。"]},
+    {"title": "四、值得复刻的三件事", "insights": ["启发一。", "启发二。", "启发三。"]},
+    {"title": "五、中国市场机会", "paragraphs": ["机会与风险。"], "china": true}
+  ],
+  "sources": [
+    {"title": "公司官网或一手来源", "url": "https://example.com/"}
+  ]
+}

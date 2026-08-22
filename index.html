@@ -3,61 +3,89 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="每天拆解一个真实 AI 创业项目，研究产品、增长、商业模式与中国市场机会。">
-  <meta property="og:title" content="AI 创业复刻数据库">
-  <meta property="og:description" content="不是新闻合集，而是一套可检索、可复用的 AI 创业案例研究库。">
+  <meta name="description" content="每天分析一个小成本 AI 创业成功案例，拆解产品、增长与商业模式，判断它能否在中国市场复刻。">
+  <meta property="og:title" content="AI 创业灵感库">
+  <meta property="og:description" content="每天一个成功案例，看见可以复刻的生意。">
   <meta property="og:type" content="website">
-  <title>AI 创业复刻数据库</title>
-  <link rel="stylesheet" href="assets/styles.css">
+  <meta property="og:url" content="https://kk2688qq.github.io/dayly/">
+  <meta property="og:image" content="https://kk2688qq.github.io/dayly/assets/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AI 创业灵感库">
+  <meta name="twitter:description" content="每天一个成功案例，看见可以复刻的生意。">
+  <meta name="twitter:image" content="https://kk2688qq.github.io/dayly/assets/og.png">
+  <title>AI 创业灵感库｜每天一个可复刻的成功案例</title>
+  <link rel="stylesheet" href="assets/styles-v2.css">
 </head>
 <body>
   <a class="skip-link" href="#cases">跳到案例列表</a>
-  <header class="site-header">
-    <a class="brand" href="./" aria-label="AI 创业复刻数据库首页">
-      <span class="brand-mark">AI</span>
-      <span>创业复刻数据库</span>
+  <header class="site-header glass-nav">
+    <a class="brand" href="./" aria-label="AI 创业灵感库首页">
+      <span class="brand-orb" aria-hidden="true"></span>
+      <span>AI 创业灵感库</span>
     </a>
     <nav aria-label="主导航">
-      <a href="#cases">全部案例</a>
+      <a href="#latest-heading">今日案例</a>
+      <a href="#cases">案例库</a>
       <a href="#taxonomy">机会地图</a>
-      <a href="about.html">关于项目</a>
+      <a href="about.html">关于</a>
     </nav>
   </header>
 
   <main>
-    <section class="hero">
-      <p class="eyebrow">AI STARTUP REPLICA DATABASE · 公开研究计划</p>
-      <h1>看懂别人如何赢，<br><em>找到自己的切入口。</em></h1>
-      <p class="hero-copy">每天拆解一个真实 AI 创业项目。不追逐热词，只研究用户为什么付钱、产品如何冷启动，以及哪些机会值得带回中国市场。</p>
+    <section class="hero apple-hero">
+      <div class="hero-aura" aria-hidden="true"></div>
+      <p class="hero-pill"><span></span> 每日更新 · 全球 AI 创业机会扫描</p>
+      <h1>每天一个成功案例。<br><em>下一个，会不会是你？</em></h1>
+      <p class="hero-copy">拆解真实的小成本 AI 生意：它为什么成功、怎样获得第一批客户，以及放到中国市场，哪里还有一扇门。</p>
       <div class="hero-actions">
-        <a class="button button-primary" href="#cases">浏览案例库 <span aria-hidden="true">↘</span></a>
-        <a class="button button-quiet" id="latest-link" href="case.html">阅读最新案例</a>
+        <a class="button button-primary" id="latest-link" href="case.html">阅读今日案例 <span aria-hidden="true">›</span></a>
+        <a class="button button-link" href="#cases">探索全部案例 <span aria-hidden="true">›</span></a>
       </div>
-      <div class="hero-stats" aria-label="数据库统计">
-        <div><strong id="case-count">—</strong><span>已收录案例</span></div>
-        <div><strong id="category-count">—</strong><span>覆盖领域</span></div>
-        <div><strong>1 / 天</strong><span>目标更新频率</span></div>
+      <div class="hero-dashboard" aria-label="案例库概览">
+        <div class="dashboard-glow" aria-hidden="true"></div>
+        <div class="dashboard-topline"><span>今日机会雷达</span><span>2026 · 持续更新</span></div>
+        <div class="dashboard-content">
+          <div class="radar-copy"><small>从一个小切口开始</small><strong>看见可以<br>复刻的生意</strong><p>To C · To B · 各行各业</p></div>
+          <div class="radar-score"><span>中国机会</span><strong>4.6</strong><small>/ 5.0</small></div>
+        </div>
+        <div class="hero-stats" aria-label="数据库统计">
+          <div><strong id="case-count">—</strong><span>深度案例</span></div>
+          <div><strong id="category-count">—</strong><span>覆盖领域</span></div>
+          <div><strong>1 / 天</strong><span>更新目标</span></div>
+        </div>
       </div>
     </section>
 
     <section class="latest" aria-labelledby="latest-heading">
       <div class="section-heading">
-        <div><p class="eyebrow">TODAY'S DEEP DIVE</p><h2 id="latest-heading">今日深度案例</h2></div>
-        <span class="issue-stamp" id="latest-issue">ISSUE —</span>
+        <div><p class="eyebrow">TODAY'S DEEP DIVE</p><h2 id="latest-heading">今天，研究一个<br>已经跑通的生意。</h2></div>
+        <span class="issue-stamp" id="latest-issue">CASE —</span>
       </div>
       <div id="featured-case" class="featured-card" aria-live="polite"></div>
     </section>
 
+    <section class="promise" aria-labelledby="promise-heading">
+      <div class="promise-heading">
+        <p class="eyebrow">WHAT YOU WILL GET</p>
+        <h2 id="promise-heading">不是资讯。<br><span>是可行动的创业判断。</span></h2>
+      </div>
+      <div class="promise-grid">
+        <article><span>01</span><h3>看懂成功</h3><p>用户为什么愿意付钱？它解决的是刚需、效率，还是情绪价值？</p></article>
+        <article><span>02</span><h3>拆开路径</h3><p>最小产品如何起步？第一批客户从哪里来？增长飞轮如何转起来？</p></article>
+        <article><span>03</span><h3>带回中国</h3><p>本土需求、渠道、竞争与监管，哪些地方需要重做，而不是照搬？</p></article>
+      </div>
+    </section>
+
     <section id="cases" class="library" aria-labelledby="library-heading">
       <div class="section-heading">
-        <div><p class="eyebrow">THE LIBRARY</p><h2 id="library-heading">全部案例</h2></div>
+        <div><p class="eyebrow">EXPLORE THE LIBRARY</p><h2 id="library-heading">灵感，不应只有一种方向。</h2></div>
         <p id="result-count" class="result-count"></p>
       </div>
       <div class="filters">
         <label class="search-box">
           <span class="visually-hidden">搜索案例</span>
           <span aria-hidden="true">⌕</span>
-          <input id="search" type="search" placeholder="搜索项目、问题或关键词…" autocomplete="off">
+          <input id="search" type="search" placeholder="搜索项目、行业、商业模式…" autocomplete="off">
         </label>
         <div class="filter-row">
           <select id="category-filter" aria-label="按行业分类筛选"><option value="">全部行业</option></select>
@@ -73,17 +101,17 @@
 
     <section id="taxonomy" class="taxonomy" aria-labelledby="taxonomy-heading">
       <div class="section-heading light">
-        <div><p class="eyebrow">OPPORTUNITY MAP</p><h2 id="taxonomy-heading">我们的机会地图</h2></div>
+        <div><p class="eyebrow">OPPORTUNITY MAP</p><h2 id="taxonomy-heading">从 To C 到 To B，<br>机会藏在每一个行业。</h2></div>
       </div>
-      <p class="taxonomy-intro">分类不是给案例贴标签，而是帮助你横向发现：同一种商业模式，如何在不同行业重复出现。</p>
+      <p class="taxonomy-intro">横向看行业，纵向看商业模型。寻找那些已经在海外被证明、但在中国仍有本土化空间的机会。</p>
       <div id="taxonomy-grid" class="taxonomy-grid"></div>
     </section>
   </main>
 
   <footer>
-    <div><span class="brand-mark small">AI</span><strong>创业复刻数据库</strong></div>
-    <p>把全球成功案例，变成下一次创业的起点。</p>
-    <p class="footer-meta">开放研究 · 持续更新 · 可复用</p>
+    <div class="footer-brand"><span class="brand-orb" aria-hidden="true"></span><strong>AI 创业灵感库</strong></div>
+    <p>每天看懂一个跑通的生意。</p>
+    <p class="footer-meta">全球案例 · 中国思考 · 每日更新</p>
   </footer>
   <script src="assets/app.js" defer></script>
 </body>

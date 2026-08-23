@@ -6,7 +6,7 @@
   "name": "项目名称",
   "tagline": "项目如何创造价值的一句话",
   "hook": "最值得读者记住的判断",
-  "summary": "80—120 字摘要：产品、用户、切口与商业结果。",
+  "summary": "80—150 字摘要：产品、用户、切口与商业结果。",
   "category": "从 docs/TAXONOMY.md 选择一个行业",
   "businessModel": "从 docs/TAXONOMY.md 选择一个创业模型",
   "customer": "主要付费用户",
@@ -20,13 +20,55 @@
     {"label": "复制难度", "value": "较低 / 中等 / 较高"}
   ],
   "sections": [
-    {"title": "一、用户真正购买的结果", "paragraphs": ["正文。"], "quote": "可选的核心判断。"},
-    {"title": "二、最小可行切入口", "paragraphs": ["正文。"]},
-    {"title": "三、增长与商业模式", "paragraphs": ["正文。"]},
-    {"title": "四、值得复刻的三件事", "insights": ["启发一。", "启发二。", "启发三。"]},
-    {"title": "五、中国市场机会", "paragraphs": ["机会与风险。"], "china": true}
+    {
+      "title": "一、项目基本信息",
+      "paragraphs": ["用于章节导语的正文段落。"],
+      "facts": [
+        {"label": "成立时间", "value": "YYYY", "note": "可选的来源或口径说明"},
+        {"label": "当前状态", "value": "独立 / 被收购 / 运营中"}
+      ]
+    },
+    {
+      "title": "二、创业起源与产品演进",
+      "timeline": [
+        {"stage": "阶段 1", "title": "发现痛点", "detail": "发生了什么，以及为何重要。"},
+        {"stage": "阶段 2", "title": "MVP", "detail": "第一版如何验证。"}
+      ]
+    },
+    {
+      "title": "三、关键决策复盘",
+      "cards": [{"title": "决策名称", "body": "选择、取舍与结果。"}]
+    },
+    {
+      "title": "四、增长与商业模式",
+      "flow": ["内容演示", "渠道分发", "下载", "付费", "留存"],
+      "subsections": [
+        {"title": "增长机制", "paragraphs": ["完整分析。"], "bullets": ["要点一", "要点二"]},
+        {"title": "单位经济", "paragraphs": ["未公开的数据不要推测。"]}
+      ]
+    },
+    {
+      "title": "五、竞争分析",
+      "table": {"columns": ["项目", "优势", "弱点"], "rows": [["本项目", "优势", "风险"]]}
+    },
+    {
+      "title": "六、中国复制分析",
+      "china": true,
+      "subsections": [
+        {"title": "中国机会", "paragraphs": ["机会判断。"]},
+        {"title": "不建议照搬", "bullets": ["风险一。"]},
+        {"title": "MVP 建议", "bullets": ["最小验证动作。"]}
+      ]
+    },
+    {
+      "title": "七、创业方法论沉淀",
+      "checklist": ["适用条件一", "适用条件二"],
+      "methods": [{"code": "P000-A", "name": "方法名称", "principle": "可以复用的一句话原则。"}],
+      "scorecard": [{"label": "方法论复制", "score": 5, "note": "评分理由。"}],
+      "note": "事实、创始人口径与编辑判断应明确区分。"
+    }
   ],
   "sources": [
-    {"title": "公司官网或一手来源", "url": "https://example.com/"}
+    {"title": "公司官网或一手来源", "url": "https://example.com/", "note": "核验范围"}
   ]
 }

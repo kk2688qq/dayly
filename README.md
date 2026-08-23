@@ -1,6 +1,6 @@
 # AI 创业复刻数据库
 
-一个零依赖、可直接部署到 GitHub Pages 的中文 AI 创业案例库。页面由纯 HTML、CSS 和 JavaScript 构成，案例集中保存在 `data/cases.json`，适合人工协作，也适合 Agent 生成草稿。
+一个零依赖、可直接部署到 GitHub Pages 的中文 AI 创业案例库。页面由纯 HTML、CSS 和 JavaScript 构成，案例集中保存在 `data/cases.json`，适合人工协作，也适合 Agent 生成草稿。详情页支持长篇研究所需的事实卡片、时间线、决策日志、增长路径、对比表、中国复制分析、评分矩阵和方法论卡片。
 
 ## 目录
 
@@ -49,5 +49,7 @@ npm test
 3. 草稿使用 `"status": "draft"`，页面不会展示。
 4. 人工核验后改为 `"published"`。
 5. 运行 `npm test` 并提交。
+
+案例对象可使用 `paragraphs`、`facts`、`timeline`、`cards`、`flow`、`table`、`subsections`、`checklist`、`scorecard` 和 `methods` 等结构化内容组件。完整示例见 `templates/case-template.json`；首页搜索会同时检索案例正文。
 
 详细分类见 `docs/TAXONOMY.md`，自动维护设计见 `docs/AUTOMATION.md`。

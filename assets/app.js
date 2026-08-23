@@ -3,6 +3,7 @@ const el=(id)=>document.getElementById(id);
 const stars=(n)=>"★".repeat(n)+"☆".repeat(5-n);
 const linkFor=(item)=>`case.html?slug=${encodeURIComponent(item.slug)}`;
 const escapeHtml=(value)=>String(value).replace(/[&<>'"]/g,(char)=>({"&":"&amp;","<":"&lt;",">":"&gt;","'":"&#39;",'"':"&quot;"}[char]));
+const searchableText=(value)=>Array.isArray(value)?value.map(searchableText).join(" "):value&&typeof value==="object"?Object.values(value).map(searchableText).join(" "):typeof value==="string"?value:"";
 
 function featuredCard(item){
   const metrics=item.metrics.map(metric=>`<div><strong>${escapeHtml(metric.value)}</strong><span>${escapeHtml(metric.label)}</span></div>`).join("");
@@ -12,7 +13,7 @@ function caseCard(item){return `<article class="case-card"><div class="card-visu
 function renderCases(){
   const query=state.query.toLocaleLowerCase("zh-CN");
   const filtered=state.cases.filter(item=>{
-    const haystack=[item.name,item.tagline,item.summary,...item.keywords].join(" ").toLocaleLowerCase("zh-CN");
+    const haystack=searchableText(item).toLocaleLowerCase("zh-CN");
     return (!query||haystack.includes(query))&&(!state.category||item.category===state.category)&&(!state.model||item.businessModel===state.model);
   });
   el("case-grid").innerHTML=filtered.map(caseCard).join("");
